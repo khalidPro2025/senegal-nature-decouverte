@@ -1,0 +1,22 @@
+node_modules
+dist
+.env
+
+# Fichiers de configuration sensibles
+.env
+.env.*
+!.env.example
+
+# Fichiers locaux et sauvegardes
+*.backup
+*.bak
+*.zip
+caddy-local-root.crt
+
+# Dépendances et compilations
+node_modules/
+dist/
+
+# Sauvegardes datées
+*.backup.*
+frontend/Caddyfile.backup.*
