@@ -1,7 +1,3 @@
-{
-    default_sni {$LAN_IP}
-}
-
 (site_common) {
     encode zstd gzip
 
@@ -14,7 +10,7 @@
     }
 
     handle /api/* {
-        reverse_proxy api:4000
+        reverse_proxy {$API_UPSTREAM}
     }
 
     handle {
@@ -31,11 +27,6 @@
     }
 }
 
-http://{$LAN_IP} {
-    import site_common
-}
-
-https://{$LAN_IP} {
-    tls internal
+:{$PORT:80} {
     import site_common
 }
