@@ -61,8 +61,8 @@ cat > frontend/src/config.js <<'__END__'
 export const SITE = {
   name: 'Sénégal Nature & Découverte',
   short: 'SENADE',
-  url: 'https://senade.com',
-  email: 'contact@senade.com',
+  url: 'https://senegalnature.com',
+  email: 'contact@orognisconsulting.com',
   phone: '+221 77 000 00 00',
   whatsapp: '221770000000',
   address: 'Dakar, Sénégal',

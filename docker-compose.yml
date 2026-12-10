@@ -70,7 +70,7 @@ services:
   web:
     build:
       context: ./frontend
-      dockerfile: Dockerfile
+      dockerfile: Dockerfile.local
     container_name: senade_web
     restart: unless-stopped
     environment:
