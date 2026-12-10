@@ -13,14 +13,19 @@ const transport = process.env.SMTP_HOST
     })
   : null;
 
-export async function notify(subject, text) {
+export async function notify(subject, text, replyTo) {
   if (!transport) {
-    return console.log(`[mail non configuré] ${subject}\n${text}`);
+    throw new Error('Configuration SMTP absente');
+  }
+
+  if (!process.env.MAIL_TO) {
+    throw new Error('Adresse destinataire MAIL_TO absente');
   }
 
   await transport.sendMail({
-    from: `"SENEGAL NATURE" <${process.env.SMTP_USER}>`,
+    from: `"Sénégal Nature & Découverte" <${process.env.SMTP_USER}>`,
     to: process.env.MAIL_TO,
+    replyTo,
     subject,
     text,
   });

@@ -179,13 +179,16 @@ app.post('/api/inquiries', inquiryLimiter, async (req, res) => {
       data.message,
     ].join('\n');
 
-    // L'enregistrement en base reste prioritaire.
-    // Une panne SMTP ne doit pas annuler la demande enregistrée.
-    Promise.resolve()
-      .then(() => notify(subject, text))
-      .catch((error) => {
-        console.error('[SENADE] Notification email failed:', error.message);
+    // Envoyer la demande par e-mail avant de confirmer au visiteur.
+    try {
+      await notify(subject, text, data.email);
+    } catch (error) {
+      console.error('[SENADE] Notification email failed:', error.message);
+
+      return res.status(503).json({
+        error: 'Votre demande est enregistrée, mais son envoi par e-mail a échoué. Veuillez nous contacter directement à contact@orognisconsulting.com.',
       });
+    }
 
     return res.status(201).json({ ok: true });
   } catch (error) {

@@ -10,3 +10,11 @@ export const pool = new pg.Pool({
   idleTimeoutMillis: 30000,
   connectionTimeoutMillis: 5000,
 });
+
+// Gestion des erreurs inattendues des connexions PostgreSQL inactives
+pool.on('error', (error) => {
+  console.error(
+    '[SENADE] Erreur inattendue du pool PostgreSQL :',
+    error.message
+  );
+});
