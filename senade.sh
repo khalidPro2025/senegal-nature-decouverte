@@ -62,7 +62,7 @@ export const SITE = {
   name: 'Sénégal Nature & Découverte',
   short: 'SENADE',
   url: 'https://senegalnature.com',
-  email: 'contact@orognisconsulting.com',
+  email: 'contact@senegalnature.com',
   phone: '+221 77 000 00 00',
   whatsapp: '221770000000',
   address: 'Dakar, Sénégal',
