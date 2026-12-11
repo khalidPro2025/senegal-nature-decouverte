@@ -179,16 +179,11 @@ app.post('/api/inquiries', inquiryLimiter, async (req, res) => {
       data.message,
     ].join('\n');
 
-    // Envoyer la demande par e-mail avant de confirmer au visiteur.
-    try {
-      await notify(subject, text, data.email);
-    } catch (error) {
+    // La demande est déjà enregistrée : l'e-mail part en arrière-plan pour ne pas
+    // faire attendre le visiteur (un SMTP lent ou bloqué ne doit pas bloquer le formulaire).
+    notify(subject, text, data.email).catch((error) => {
       console.error('[SENADE] Notification email failed:', error.message);
-
-      return res.status(503).json({
-        error: 'Votre demande est enregistrée, mais son envoi par e-mail a échoué. Veuillez nous contacter directement à contact@orognisconsulting.com.',
-      });
-    }
+    });
 
     return res.status(201).json({ ok: true });
   } catch (error) {
