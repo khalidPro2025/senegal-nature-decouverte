@@ -181,6 +181,60 @@ p {
   color: var(--color-brand-dark);
 }
 
+.btn-sun,
+.btn-ghost {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0.75rem 1.35rem;
+  font-weight: 700;
+  text-align: center;
+  transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.btn-sun:hover,
+.btn-ghost:hover {
+  transform: translateY(-2px);
+}
+
+.btn-sun {
+  background: #f5b700;
+  color: #10241a;
+}
+
+.btn-sun:hover {
+  background: #c99500;
+  box-shadow: 0 8px 22px rgb(245 183 0 / 28%);
+}
+
+.btn-ghost {
+  border-color: rgb(255 255 255 / 70%);
+  background: rgb(255 255 255 / 10%);
+  color: white;
+  backdrop-filter: blur(4px);
+}
+
+.btn-ghost:hover {
+  background: rgb(255 255 255 / 22%);
+}
+
+.section-space {
+  padding-block: clamp(3rem, 6vw, 5.5rem);
+}
+
+.section-kicker-dark {
+  margin-bottom: 0.6rem;
+  color: var(--color-brand);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
 .input {
   width: 100%;
   min-height: 48px;
