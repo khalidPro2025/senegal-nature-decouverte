@@ -5,7 +5,7 @@ import rateLimit from 'express-rate-limit';
 import { z } from 'zod';
 
 import { pool } from './db.js';
-import { notify } from './mail.js';
+import { notify, confirmToVisitor } from './mail.js';
 
 const app = express();
 const PORT = Number(process.env.PORT) || 4000;
@@ -183,6 +183,10 @@ app.post('/api/inquiries', inquiryLimiter, async (req, res) => {
     // faire attendre le visiteur (un SMTP lent ou bloqué ne doit pas bloquer le formulaire).
     notify(subject, text, data.email).catch((error) => {
       console.error('[SENADE] Notification email failed:', error.message);
+    });
+
+    confirmToVisitor(data.email, data.name).catch((error) => {
+      console.error('[SENADE] Visitor confirmation failed:', error.message);
     });
 
     return res.status(201).json({ ok: true });
