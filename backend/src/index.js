@@ -186,52 +186,6 @@ app.post('/api/inquiries', inquiryLimiter, async (req, res) => {
     });
 
     return res.status(201).json({ ok: true });
-  }
-
-  try {
-    await pool.query(
-      `INSERT INTO inquiries
-        (type, name, email, phone, circuit, travelers, travel_date, message)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8)`,
-      [
-        data.type,
-        data.name,
-        data.email,
-        data.phone || null,
-        data.circuit || null,
-        data.travelers ?? null,
-        data.date || null,
-        data.message,
-      ]
-    );
-
-    const subject =
-      `[SENADE] Nouvelle demande (${data.type}) – ${data.name}`;
-
-    const text = [
-      `Nom : ${data.name}`,
-      `E-mail : ${data.email}`,
-      `Téléphone : ${data.phone || '-'}`,
-      `Destination / circuit : ${data.circuit || '-'}`,
-      `Voyageurs : ${data.travelers ?? '-'}`,
-      `Date envisagée : ${data.date || '-'}`,
-      '',
-      'Message :',
-      data.message,
-    ].join('\n');
-
-    // Envoyer la demande par e-mail avant de confirmer au visiteur.
-    try {
-      await notify(subject, text, data.email);
-    } catch (error) {
-      console.error('[SENADE] Notification email failed:', error.message);
-
-      return res.status(503).json({
-        error: 'Votre demande est enregistrée, mais son envoi par e-mail a échoué. Veuillez nous contacter directement à contact@orognisconsulting.com.',
-      });
-    }
-
-    return res.status(201).json({ ok: true });
   } catch (error) {
     console.error('[SENADE] Inquiry database error:', error.message);
 
