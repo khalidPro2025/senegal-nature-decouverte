@@ -179,6 +179,47 @@ app.post('/api/inquiries', inquiryLimiter, async (req, res) => {
       data.message,
     ].join('\n');
 
+    // La demande est déjà enregistrée : l'e-mail part en arrière-plan pour ne pas
+    // faire attendre le visiteur (un SMTP lent ou bloqué ne doit pas bloquer le formulaire).
+    notify(subject, text, data.email).catch((error) => {
+      console.error('[SENADE] Notification email failed:', error.message);
+    });
+
+    return res.status(201).json({ ok: true });
+  }
+
+  try {
+    await pool.query(
+      `INSERT INTO inquiries
+        (type, name, email, phone, circuit, travelers, travel_date, message)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8)`,
+      [
+        data.type,
+        data.name,
+        data.email,
+        data.phone || null,
+        data.circuit || null,
+        data.travelers ?? null,
+        data.date || null,
+        data.message,
+      ]
+    );
+
+    const subject =
+      `[SENADE] Nouvelle demande (${data.type}) – ${data.name}`;
+
+    const text = [
+      `Nom : ${data.name}`,
+      `E-mail : ${data.email}`,
+      `Téléphone : ${data.phone || '-'}`,
+      `Destination / circuit : ${data.circuit || '-'}`,
+      `Voyageurs : ${data.travelers ?? '-'}`,
+      `Date envisagée : ${data.date || '-'}`,
+      '',
+      'Message :',
+      data.message,
+    ].join('\n');
+
     // Envoyer la demande par e-mail avant de confirmer au visiteur.
     try {
       await notify(subject, text, data.email);
