@@ -16,7 +16,38 @@ const transport = process.env.SMTP_HOST
     })
   : null;
 
+// Railway bloque souvent le SMTP sortant : si RESEND_API_KEY est défini,
+// l'e-mail part par l'API HTTPS de Resend (port 443) au lieu du SMTP.
+async function notifyResend(subject, text, replyTo) {
+  const response = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      from: process.env.MAIL_FROM || 'Sénégal Nature & Découverte <onboarding@resend.dev>',
+      to: process.env.MAIL_TO.split(',').map((a) => a.trim()),
+      reply_to: replyTo,
+      subject,
+      text,
+    }),
+    signal: AbortSignal.timeout(10000),
+  });
+
+  if (!response.ok) {
+    throw new Error(`Resend ${response.status}: ${await response.text()}`);
+  }
+}
+
 export async function notify(subject, text, replyTo) {
+  if (process.env.RESEND_API_KEY) {
+    if (!process.env.MAIL_TO) {
+      throw new Error('Adresse destinataire MAIL_TO absente');
+    }
+    return notifyResend(subject, text, replyTo);
+  }
+
   if (!transport) {
     throw new Error('Configuration SMTP absente');
   }
