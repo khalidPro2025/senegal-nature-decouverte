@@ -102,7 +102,7 @@ export default function SearchBar() {
   return (
     <form
       onSubmit={handleSubmit}
-      className="relative mx-auto w-full max-w-2xl"
+      className="relative w-full max-w-2xl"
       role="search"
     >
       <label htmlFor="destination-search" className="sr-only">

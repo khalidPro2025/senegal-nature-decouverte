@@ -33,8 +33,8 @@ export default function Hero() {
             {t('hero.subtitle')}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/circuits" className="btn-sun">{t('hero.cta1')}</Link>
-            <Link to="/destinations" className="btn-ghost">{t('hero.cta2')}</Link>
+            <Link to="/destinations" className="btn-sun">{t('hero.cta1')}</Link>
+            <Link to="/contact" className="btn-ghost">{t('hero.cta2')}</Link>
           </div>
         </motion.div>
         <div className="mt-12 max-w-4xl">
