@@ -92,7 +92,7 @@ export default function Hebergements() {
                 Hôtel, maison d’hôtes, campement ou écolodge :
                 découvrez les différentes possibilités d’hébergement
                 pour choisir un séjour adapté à votre destination,
-                à vos envies et à votre budget.
+                à vos envies.
               </p>
 
               <div className="mt-9 flex flex-wrap gap-4">
@@ -137,7 +137,7 @@ export default function Hebergements() {
 
             <p className="mt-5 text-base leading-relaxed text-night/70 sm:text-lg">
               Le choix d’un hébergement dépend de votre destination,
-              de votre budget, du niveau de confort souhaité et de
+              du niveau de confort souhaité et de
               la période de votre séjour. Le Sénégal propose plusieurs
               formes d’accueil, des centres urbains aux espaces naturels.
             </p>
@@ -216,7 +216,7 @@ export default function Hebergements() {
             <div className="mt-10 rounded-2xl border border-brand/10 bg-white/70 px-6 py-5">
               <p className="text-center text-sm leading-relaxed text-night/60">
                 Les catégories présentées sont indicatives. Les
-                établissements, les disponibilités, les tarifs et les
+                établissements, les disponibilités et les
                 conditions de séjour doivent être vérifiés auprès
                 des prestataires concernés.
               </p>
@@ -246,7 +246,7 @@ export default function Hebergements() {
               <p className="mt-6 leading-relaxed text-night/70">
                 Avant de choisir votre hébergement, prenez en compte
                 la localisation, l’accès aux transports, les services
-                proposés, le confort et votre budget.
+                proposés, et le confort.
               </p>
 
               <p className="mt-4 leading-relaxed text-night/70">

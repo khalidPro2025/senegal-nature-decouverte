@@ -72,10 +72,9 @@ export const destinations = [
   },
 ];
 
-// Prix indicatifs : à remplacer par vos tarifs réels
 export const circuits = [
   {
-    slug: 'senegal-essentiel', title: 'Le Sénégal Essentiel', days: 7, price: 890, level: 'Facile', theme: 'culture',
+    slug: 'senegal-essentiel', title: 'Le Sénégal Essentiel', days: 7, level: 'Facile', theme: 'culture',
     destinations: ['dakar-goree', 'lac-rose', 'bandia', 'saint-louis', 'djoudj'],
     summary: 'De Dakar à Saint-Louis : culture, safari et oiseaux migrateurs.',
     image: '/images/circuit-essentiel.jpg',
@@ -92,7 +91,7 @@ export const circuits = [
     ],
   },
   {
-    slug: 'saloum-nature', title: 'Saloum, Mangroves & Baobabs', days: 4, price: 480, level: 'Facile', theme: 'nature',
+    slug: 'saloum-nature', title: 'Saloum, Mangroves & Baobabs', days: 4, level: 'Facile', theme: 'nature',
     destinations: ['saloum'],
     summary: 'Pirogue, mangroves et villages sérères en écolodge.',
     image: '/images/circuit-saloum.jpg',
@@ -106,7 +105,7 @@ export const circuits = [
     ],
   },
   {
-    slug: 'casamance-authentique', title: 'Casamance Authentique', days: 8, price: 1190, level: 'Modéré', theme: 'plage',
+    slug: 'casamance-authentique', title: 'Casamance Authentique', days: 8, level: 'Modéré', theme: 'plage',
     destinations: ['casamance'],
     summary: 'Ziguinchor, Carabane, villages diolas et plages de Cap Skirring.',
     image: '/images/circuit-casamance.jpg',
@@ -124,7 +123,7 @@ export const circuits = [
     ],
   },
   {
-    slug: 'kedougou-bassari', title: 'Kédougou & Pays Bassari', days: 6, price: 990, level: 'Sportif', theme: 'aventure',
+    slug: 'kedougou-bassari', title: 'Kédougou & Pays Bassari', days: 6, level: 'Sportif', theme: 'aventure',
     destinations: ['kedougou'],
     summary: 'Randonnées, cascades et rencontres Bassari et Bédik.',
     image: '/images/circuit-kedougou.jpg',
@@ -149,7 +148,6 @@ export const guide = [
   { q: 'Formalités d’entrée', a: 'Passeport valide. Les conditions de visa dépendent de votre nationalité : vérifiez-les auprès de l’ambassade/consulat du Sénégal avant le départ.' },
   { q: 'Meilleure période', a: 'De novembre à mai, la saison sèche est idéale (températures agréables, ciel dégagé). L’ornithologie au Djoudj est excellente de novembre à avril. La saison des pluies (juillet–septembre) est verdoyante mais plus humide.' },
   { q: 'Santé', a: 'Consultez votre médecin ou un centre de vaccination avant le départ (fièvre jaune, paludisme, rappels usuels). Prévoyez anti-moustiques, crème solaire et trousse de base.' },
-  { q: 'Monnaie & paiement', a: 'Franc CFA (XOF), arrimé à l’euro (1 € = 655,957 XOF). Les distributeurs sont courants en ville ; prévoyez du liquide en brousse. Wave et Orange Money sont très répandus.' },
   { q: 'Langues', a: 'Français (langue officielle) et wolof. Quelques mots : « Salaam aleikum » (bonjour), « Jërëjëf » (merci), « Nanga def ? » (comment vas-tu ?).' },
   { q: 'Transport', a: 'Aéroport international Blaise Diagne (AIBD). Sur place : minibus/4x4 privés, taxis, ferries (Gorée) et vols intérieurs vers la Casamance.' },
   { q: 'Électricité', a: '220 V / 50 Hz. Prises de type C, D, E et K : prévoyez un adaptateur.' },

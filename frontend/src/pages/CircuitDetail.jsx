@@ -59,8 +59,6 @@ export default function CircuitDetail() {
         </div>
 
         <aside className="h-fit rounded-3xl bg-white p-6 shadow-lg lg:sticky lg:top-24">
-          <p className="text-sm text-night/60">{t('common.from')}</p>
-          <p className="mb-4 text-4xl font-extrabold text-earth">{c.price} € <span className="text-sm font-normal text-night/60">/ pers.</span></p>
           <InquiryForm type="devis" circuit={c.title} />
         </aside>
       </div>
