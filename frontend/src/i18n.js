@@ -85,7 +85,6 @@ const resources = {
         included: 'Inclus',
         itinerary: 'Itinéraire',
         notIncluded: 'Non inclus',
-        indicativePrice: 'Tarif indicatif',
         requestInformation: 'Demander des informations',
       },
 
@@ -186,7 +185,6 @@ const resources = {
         included: 'Included',
         itinerary: 'Itinerary',
         notIncluded: 'Not included',
-        indicativePrice: 'Indicative price',
         requestInformation: 'Request information',
       },
 

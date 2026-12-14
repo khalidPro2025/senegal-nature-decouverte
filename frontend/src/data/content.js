@@ -72,10 +72,9 @@ export const destinations = [
   },
 ];
 
-// Prix indicatifs : à remplacer par vos tarifs réels
 export const circuits = [
   {
-    slug: 'senegal-essentiel', title: 'Le Sénégal Essentiel', days: 7, price: 890, level: 'Facile', theme: 'culture',
+    slug: 'senegal-essentiel', title: 'Le Sénégal Essentiel', days: 7, level: 'Facile', theme: 'culture',
     destinations: ['dakar-goree', 'lac-rose', 'bandia', 'saint-louis', 'djoudj'],
     summary: 'De Dakar à Saint-Louis : culture, safari et oiseaux migrateurs.',
     image: '/images/circuit-essentiel.jpg',
@@ -92,7 +91,7 @@ export const circuits = [
     ],
   },
   {
-    slug: 'saloum-nature', title: 'Saloum, Mangroves & Baobabs', days: 4, price: 480, level: 'Facile', theme: 'nature',
+    slug: 'saloum-nature', title: 'Saloum, Mangroves & Baobabs', days: 4, level: 'Facile', theme: 'nature',
     destinations: ['saloum'],
     summary: 'Pirogue, mangroves et villages sérères en écolodge.',
     image: '/images/circuit-saloum.jpg',
@@ -106,7 +105,7 @@ export const circuits = [
     ],
   },
   {
-    slug: 'casamance-authentique', title: 'Casamance Authentique', days: 8, price: 1190, level: 'Modéré', theme: 'plage',
+    slug: 'casamance-authentique', title: 'Casamance Authentique', days: 8, level: 'Modéré', theme: 'plage',
     destinations: ['casamance'],
     summary: 'Ziguinchor, Carabane, villages diolas et plages de Cap Skirring.',
     image: '/images/circuit-casamance.jpg',
@@ -124,7 +123,7 @@ export const circuits = [
     ],
   },
   {
-    slug: 'kedougou-bassari', title: 'Kédougou & Pays Bassari', days: 6, price: 990, level: 'Sportif', theme: 'aventure',
+    slug: 'kedougou-bassari', title: 'Kédougou & Pays Bassari', days: 6, level: 'Sportif', theme: 'aventure',
     destinations: ['kedougou'],
     summary: 'Randonnées, cascades et rencontres Bassari et Bédik.',
     image: '/images/circuit-kedougou.jpg',

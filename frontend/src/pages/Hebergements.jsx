@@ -216,7 +216,7 @@ export default function Hebergements() {
             <div className="mt-10 rounded-2xl border border-brand/10 bg-white/70 px-6 py-5">
               <p className="text-center text-sm leading-relaxed text-night/60">
                 Les catégories présentées sont indicatives. Les
-                établissements, les disponibilités, les tarifs et les
+                établissements, les disponibilités et les
                 conditions de séjour doivent être vérifiés auprès
                 des prestataires concernés.
               </p>

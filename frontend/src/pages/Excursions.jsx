@@ -194,7 +194,7 @@ export default function Excursions() {
 
             <p className="mt-10 text-center text-xs leading-relaxed text-night/55">
               Les activités présentées sont des pistes de découverte.
-              Leur disponibilité, leur durée, leurs tarifs et leurs
+              Leur disponibilité, leur durée et leurs
               conditions sont à confirmer lors de votre demande.
             </p>
           </div>
