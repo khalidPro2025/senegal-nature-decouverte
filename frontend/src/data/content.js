@@ -148,7 +148,6 @@ export const guide = [
   { q: 'Formalités d’entrée', a: 'Passeport valide. Les conditions de visa dépendent de votre nationalité : vérifiez-les auprès de l’ambassade/consulat du Sénégal avant le départ.' },
   { q: 'Meilleure période', a: 'De novembre à mai, la saison sèche est idéale (températures agréables, ciel dégagé). L’ornithologie au Djoudj est excellente de novembre à avril. La saison des pluies (juillet–septembre) est verdoyante mais plus humide.' },
   { q: 'Santé', a: 'Consultez votre médecin ou un centre de vaccination avant le départ (fièvre jaune, paludisme, rappels usuels). Prévoyez anti-moustiques, crème solaire et trousse de base.' },
-  { q: 'Monnaie & paiement', a: 'Franc CFA (XOF), arrimé à l’euro (1 € = 655,957 XOF). Les distributeurs sont courants en ville ; prévoyez du liquide en brousse. Wave et Orange Money sont très répandus.' },
   { q: 'Langues', a: 'Français (langue officielle) et wolof. Quelques mots : « Salaam aleikum » (bonjour), « Jërëjëf » (merci), « Nanga def ? » (comment vas-tu ?).' },
   { q: 'Transport', a: 'Aéroport international Blaise Diagne (AIBD). Sur place : minibus/4x4 privés, taxis, ferries (Gorée) et vols intérieurs vers la Casamance.' },
   { q: 'Électricité', a: '220 V / 50 Hz. Prises de type C, D, E et K : prévoyez un adaptateur.' },

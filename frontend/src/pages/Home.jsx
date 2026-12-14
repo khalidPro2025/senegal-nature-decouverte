@@ -14,7 +14,7 @@ const DestinationMap = lazy(() => import('../components/DestinationMap'));
 const WHY = [
   { icon: Users, title: 'Découverte locale', text: 'Des expériences pensées autour des territoires, des habitants et des richesses du Sénégal.' },
   { icon: Leaf, title: 'Nature & responsabilité', text: 'Une attention portée aux milieux naturels et aux initiatives locales.' },
-  { icon: Compass, title: 'Voyages adaptables', text: 'Des idées de circuits à ajuster selon vos envies, vos dates et votre budget.' },
+  { icon: Compass, title: 'Voyages adaptables', text: 'Des idées de circuits à ajuster selon vos envies, et vos dates.' },
   { icon: HeartHandshake, title: 'Échange & accompagnement', text: 'Une demande étudiée avec vous avant toute confirmation de prestation.' },
 ];
 
