@@ -29,15 +29,10 @@ export default function CircuitCard({ c }) {
             <span className="flex items-center gap-1"><Clock size={14} /> {c.days} j</span>
             <span className="flex items-center gap-1"><Gauge size={14} /> {c.level}</span>
           </span>
-          <span className="text-right text-xs text-night/60">
-            Tarif indicatif
-            <b className="block text-sm text-earth">{c.price} € / personne*</b>
-          </span>
         </div>
         <span className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-brand">
           Demander des informations <ArrowUpRight size={16} />
         </span>
-        <p className="mt-2 text-[11px] text-night/50">* Montant à confirmer selon les dates et prestations.</p>
       </div>
     </Link>
   );
