@@ -88,7 +88,7 @@ export default function Culture() {
                 </p>
               </div>
 
-              <h1 className="font-display text-4xl font-bold leading-tight sm:text-6xl lg:text-7xl">
+              <h1 className="font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.015em] sm:text-6xl lg:text-7xl">
                 Une terre de cultures,
                 <span className="mt-2 block text-sun">
                   d'histoire et de rencontres
@@ -134,11 +134,11 @@ export default function Culture() {
         ====================================================== */}
         <section className="container-x py-20 sm:py-24">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="inline-flex text-xs font-bold uppercase tracking-[0.18em] text-brand">
+            <p className="section-kicker-dark">
               Identité & diversité
             </p>
 
-            <h2 className="mt-3 font-display text-3xl font-bold text-night sm:text-4xl">
+            <h2 className="mt-3 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] text-night sm:text-5xl">
               Les richesses culturelles du Sénégal
             </h2>
 
@@ -216,11 +216,11 @@ export default function Culture() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <p className="inline-flex text-xs font-bold uppercase tracking-[0.18em] text-brand">
+              <p className="section-kicker-dark">
                 Au-delà des paysages
               </p>
 
-              <h2 className="mt-3 font-display text-3xl font-bold leading-tight text-night sm:text-4xl">
+              <h2 className="mt-3 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] text-night sm:text-5xl">
                 Chaque territoire raconte une histoire
               </h2>
 
@@ -297,11 +297,11 @@ export default function Culture() {
             <div className="absolute -bottom-24 -left-20 h-72 w-72 rounded-full bg-sun/15 blur-3xl" />
 
             <div className="relative z-10 mx-auto max-w-3xl">
-              <p className="text-xs font-bold uppercase tracking-[0.22em] text-sun">
+              <p className="text-xs font-semibold uppercase tracking-[0.28em] text-sun">
                 Votre voyage commence par une rencontre
               </p>
 
-              <h2 className="mt-5 font-display text-3xl font-bold leading-tight sm:text-5xl">
+              <h2 className="mt-5 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] sm:text-5xl">
                 Découvrez le Sénégal dans toute sa richesse
               </h2>
 

@@ -12,7 +12,7 @@ export default function Contact() {
       />
 
       <div>
-        <h1 className="text-4xl font-bold">Parlons de votre voyage</h1>
+        <p className="section-kicker-dark">Devis gratuit</p><h1 className="page-title">Parlons de votre voyage</h1>
         <p className="mt-3 text-night/70">
           Décrivez votre projet : nous vous répondons sous 24 h avec une proposition personnalisée.
         </p>

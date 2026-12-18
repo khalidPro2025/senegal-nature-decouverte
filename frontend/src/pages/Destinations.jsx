@@ -12,7 +12,7 @@ export default function Destinations() {
   return (
     <div className="container-x pb-10 pt-28">
       <SEO title="Destinations" description="Explorez les plus belles destinations du Sénégal : Dakar, Saint-Louis, Saloum, Casamance…" />
-      <h1 className="text-4xl font-bold">Destinations</h1>
+      <div className="mx-auto mb-10 max-w-2xl text-center"><p className="section-kicker-dark">Explorer le Sénégal</p><h1 className="page-title">Destinations</h1><p className="mt-3 text-night/65">Dakar, Saint-Louis, Saloum, Casamance : choisissez une région ou un thème.</p></div>
       <div className="mt-6 flex flex-wrap gap-2">
         {[{ id: 'all', label: 'Toutes' }, ...THEMES].map((t) => (
           <button key={t.id} onClick={() => setTheme(t.id)}

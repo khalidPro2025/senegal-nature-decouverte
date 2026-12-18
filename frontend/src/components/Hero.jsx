@@ -26,7 +26,7 @@ export default function Hero() {
           <p className="mb-5 inline-flex items-center gap-2 rounded-full bg-sun px-4 py-2 text-xs font-bold uppercase tracking-widest text-night">
             <Compass size={15} /> {t('hero.kicker')}
           </p>
-          <h1 className="text-4xl font-extrabold leading-tight sm:text-6xl lg:text-7xl">
+          <h1 className="font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.015em] sm:text-6xl lg:text-7xl">
             {t('hero.title')}
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/85 sm:text-xl">

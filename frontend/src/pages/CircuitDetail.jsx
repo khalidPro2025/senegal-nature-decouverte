@@ -7,12 +7,17 @@ import InquiryForm from '../components/InquiryForm';
 import { circuits, destinations } from '../data/content';
 import NotFound from './NotFound';
 
+import { lazy, Suspense } from 'react';
+const DestinationMap = lazy(() => import('../components/DestinationMap'));
+
 export default function CircuitDetail() {
   const { slug } = useParams();
   const { t } = useTranslation();
   const c = circuits.find((x) => x.slug === slug);
   if (!c) return <NotFound />;
 
+  const mapItems = destinations.filter((d) => c.destinations.includes(d.slug));
+  const mapCenter = mapItems.length ? [mapItems.reduce((s, d) => s + d.coords[0], 0) / mapItems.length, mapItems.reduce((s, d) => s + d.coords[1], 0) / mapItems.length] : [14.2, -15.5];
   return (
     <>
       <SEO title={c.title} description={c.summary} />
@@ -50,6 +55,14 @@ export default function CircuitDetail() {
             </div>
           </div>
 
+        {mapItems.length > 0 && (
+          <section className="mt-12">
+            <h2 className="mb-6 text-2xl font-bold">Carte de la région</h2>
+            <Suspense fallback={<div className="h-[360px] animate-pulse rounded-3xl bg-night/10" />}>
+              <DestinationMap items={mapItems} center={mapCenter} zoom={7} height="h-[360px]" />
+            </Suspense>
+          </section>
+        )}
           <div className="mt-10 flex flex-wrap gap-2">
             {c.destinations.map((s) => {
               const d = destinations.find((x) => x.slug === s);
@@ -59,8 +72,8 @@ export default function CircuitDetail() {
         </div>
 
         <aside className="h-fit rounded-3xl bg-white p-6 shadow-lg lg:sticky lg:top-24">
-          <p className="text-sm text-night/60">{t('common.from')}</p>
-          <p className="mb-4 text-4xl font-extrabold text-earth">{c.price} € <span className="text-sm font-normal text-night/60">/ pers.</span></p>
+ {c.price && (<><p className="text-sm text-night/60">{t('common.from')}</p>
+          <p className="mb-4 text-4xl font-extrabold text-earth">{c.price} € <span className="text-sm font-normal text-night/60">/ pers.</span></p></>)}
           <InquiryForm type="devis" circuit={c.title} />
         </aside>
       </div>

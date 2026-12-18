@@ -51,7 +51,7 @@ export default function Excursions() {
                 </p>
               </div>
 
-              <h1 className="font-display text-4xl font-bold leading-tight sm:text-6xl lg:text-7xl">
+              <h1 className="font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.015em] sm:text-6xl lg:text-7xl [text-shadow:0_2px_30px_rgba(0,0,0,.25)]">
                 Explorez le Sénégal,
                 <span className="mt-2 block text-sun">
                   une expérience à la fois
@@ -96,11 +96,11 @@ export default function Excursions() {
         ====================================================== */}
         <section className="container-x py-20 sm:py-24">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="inline-flex text-xs font-bold uppercase tracking-[0.18em] text-brand">
+            <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.28em] text-brand"><span className="h-px w-10 bg-sun" />
               À la découverte du Sénégal
             </p>
 
-            <h2 className="mt-3 font-display text-3xl font-bold text-night sm:text-4xl">
+            <h2 className="mt-3 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] text-night sm:text-5xl">
               Des expériences pour découvrir le pays autrement
             </h2>
 
@@ -119,11 +119,11 @@ export default function Excursions() {
           <div className="container-x">
             <div className="mb-12 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand">
+                <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.28em] text-brand"><span className="h-px w-10 bg-sun" />
                   Nos idées de découverte
                 </p>
 
-                <h2 className="mt-3 font-display text-3xl font-bold text-night sm:text-4xl">
+                <h2 className="mt-3 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] text-night sm:text-5xl">
                   Des escapades au cœur des territoires
                 </h2>
               </div>
@@ -160,7 +160,7 @@ export default function Excursions() {
                       <div className="absolute inset-0 bg-gradient-to-t from-night/55 via-transparent to-transparent" />
 
                       {item.category && (
-                        <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1.5 text-xs font-bold text-brand-dark">
+                        <span className="absolute bottom-4 left-4 rounded-full bg-night/65 px-3 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-md">
                           {item.category}
                         </span>
                       )}
@@ -178,6 +178,8 @@ export default function Excursions() {
                       <p className="mt-3 flex-1 text-sm leading-relaxed text-night/65">
                         {item.description}
                       </p>
+                 {item.region && <p className="mt-3 text-xs font-semibold uppercase tracking-wider text-brand">{item.region}</p>}
+                 {item.highlights && <ul className="mt-4 flex flex-wrap gap-2">{item.highlights.map((h) => <li key={h} className="rounded-full bg-brand-light px-3 py-1 text-xs font-medium text-brand-dark">{h}</li>)}</ul>}
 
                       <Link
                         to="/contact"
@@ -206,11 +208,11 @@ export default function Excursions() {
         <section className="container-x py-20 sm:py-24">
           <div className="grid items-center gap-10 rounded-3xl bg-white lg:grid-cols-2 lg:gap-16">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand">
+              <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.28em] text-brand"><span className="h-px w-10 bg-sun" />
                 Préparer son expérience
               </p>
 
-              <h2 className="mt-3 font-display text-3xl font-bold leading-tight text-night sm:text-4xl">
+              <h2 className="mt-3 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] text-night sm:text-5xl">
                 Une découverte qui suit vos envies
               </h2>
 

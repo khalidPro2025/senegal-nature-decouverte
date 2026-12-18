@@ -76,12 +76,12 @@ export default function Hebergements() {
               <div className="mb-6 flex items-center gap-3">
                 <span className="h-px w-10 bg-sun" />
 
-                <p className="text-xs font-bold uppercase tracking-[0.25em] text-sun">
+                <p className="text-xs font-semibold uppercase tracking-[0.28em] text-sun">
                   Confort, accueil & art de vivre
                 </p>
               </div>
 
-              <h1 className="font-display text-4xl font-bold leading-tight sm:text-6xl lg:text-7xl">
+              <h1 className="font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.015em] sm:text-6xl lg:text-7xl">
                 Trouvez votre
                 <span className="mt-2 block text-sun">
                   façon de séjourner au Sénégal
@@ -127,11 +127,11 @@ export default function Hebergements() {
         ====================================================== */}
         <section className="container-x py-20 sm:py-24">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="inline-flex text-xs font-bold uppercase tracking-[0.18em] text-brand">
+            <p className="section-kicker-dark">
               Organiser son séjour
             </p>
 
-            <h2 className="mt-3 font-display text-3xl font-bold text-night sm:text-4xl">
+            <h2 className="mt-3 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] text-night sm:text-5xl">
               Un hébergement adapté à chaque expérience
             </h2>
 
@@ -150,11 +150,11 @@ export default function Hebergements() {
         <section className="bg-sand py-20 sm:py-24">
           <div className="container-x">
             <div className="mb-12 text-center">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand">
+              <p className="section-kicker-dark">
                 Les possibilités de séjour
               </p>
 
-              <h2 className="mt-3 font-display text-3xl font-bold text-night sm:text-4xl">
+              <h2 className="mt-3 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] text-night sm:text-5xl">
                 Quatre façons de découvrir le Sénégal
               </h2>
 
@@ -235,11 +235,11 @@ export default function Hebergements() {
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
             >
-              <p className="inline-flex text-xs font-bold uppercase tracking-[0.18em] text-brand">
+              <p className="section-kicker-dark">
                 Bien préparer son voyage
               </p>
 
-              <h2 className="mt-3 font-display text-3xl font-bold leading-tight text-night sm:text-4xl">
+              <h2 className="mt-3 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] text-night sm:text-5xl">
                 Le bon hébergement contribue à la réussite du séjour
               </h2>
 
@@ -322,7 +322,7 @@ export default function Hebergements() {
                 Préparer votre séjour
               </p>
 
-              <h2 className="mt-5 font-display text-3xl font-bold leading-tight sm:text-5xl">
+              <h2 className="mt-5 font-display text-4xl font-bold leading-[1.12] tracking-[-0.01em] sm:text-5xl">
                 Trouvons le cadre idéal pour votre voyage
               </h2>
 

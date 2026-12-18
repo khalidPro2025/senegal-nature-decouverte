@@ -23,7 +23,7 @@ const resources = {
       hero: {
         kicker: 'Découvrez le Sénégal autrement',
         title: 'Découvrez le Sénégal autrement',
-        subtitle: 'Explorez les paysages, les cultures et les expériences authentiques du Sénégal.',
+        subtitle: 'Explorez les paysages, les cultures, les expériences authentiques du Sénégal, et participez à une activité de protection de l’environnement.',
         cta1: 'Explorer les destinations',
         cta2: 'Nous contacter',
         discover: 'Explorer les destinations',

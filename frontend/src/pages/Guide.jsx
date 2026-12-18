@@ -5,7 +5,7 @@ export default function Guide() {
   return (
     <div className="container-x max-w-3xl pt-28">
       <SEO title="Guide pratique" description="Visa, santé, monnaie, meilleure période : tout savoir avant de partir au Sénégal." />
-      <h1 className="text-4xl font-bold">Guide pratique du Sénégal</h1>
+      <p className="section-kicker-dark">Préparer votre voyage</p><h1 className="page-title">Guide pratique du Sénégal</h1>
       <p className="mt-2 text-night/70">Les infos essentielles pour préparer votre voyage.</p>
       <div className="mt-8 space-y-3">
         {guide.map((g) => (

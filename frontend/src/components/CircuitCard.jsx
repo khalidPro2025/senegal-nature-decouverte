@@ -3,9 +3,8 @@ import { useTranslation } from 'react-i18next';
 import { Clock, Gauge, ArrowUpRight } from 'lucide-react';
 import SmartImage from './SmartImage';
 
-export default function CircuitCard({ c }) {
+export default function CircuitCard({ c, hideDays = false }) {
   const { t } = useTranslation();
-
   return (
     <Link
       to={`/circuits/${c.slug}`}
@@ -17,16 +16,18 @@ export default function CircuitCard({ c }) {
           alt={c.title}
           className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
         />
-        <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-brand">
-          {c.days} {t('common.days')}
-        </span>
+        {!hideDays && (
+          <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold text-brand">
+            {c.days} {t('common.days')}
+          </span>
+        )}
       </div>
       <div className="flex flex-1 flex-col p-6">
         <h3 className="text-xl font-bold">{c.title}</h3>
         <p className="mt-2 flex-1 text-sm leading-relaxed text-night/70">{c.summary}</p>
         <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-night/10 pt-4">
           <span className="flex flex-wrap items-center gap-3 text-xs text-night/60">
-            <span className="flex items-center gap-1"><Clock size={14} /> {c.days} j</span>
+            {!hideDays && <span className="flex items-center gap-1"><Clock size={14} /> {c.days} j</span>}
             <span className="flex items-center gap-1"><Gauge size={14} /> {c.level}</span>
           </span>
         </div>
